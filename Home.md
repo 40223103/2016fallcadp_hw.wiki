@@ -7,4 +7,4 @@
 ### (2)[2D零件繪製](http://solvespace.com/2d.pl)
 ### (3)[零件組立](http://solvespace.com/box.pl)
 ### (4)[使用約束條件繪圖](http://solvespace.com/constraints.pl)(含平面機構模擬與關鍵點座標輸出及驗證)
-### (5)連桿組立與模擬[連桿組立與模擬](http://solvespace.com/linkage.pl)
+### (5)[連桿組立與模擬](http://solvespace.com/linkage.pl)
