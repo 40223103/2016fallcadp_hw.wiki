@@ -1,4 +1,4 @@
-# Welcome to the 電腦輔助設計實習(四社二甲) 40223103 李靜如 the homework wiki!
+# Welcome to the 電腦輔助設計實習(四設二甲) 40223103 李靜如 the homework wiki!
 
 # *期中前
 ##  到10/20為止的課堂回顧:
